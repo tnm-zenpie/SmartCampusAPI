@@ -1,0 +1,11 @@
+com\bookstore\smartcampusapi\resources\JakartaEE10Resource.class
+resources\SensorReadingResource.class
+resources\SensorResource.class
+database\DataStore.class
+resources\DiscoveryResource.class
+models\Room.class
+config\ApplicationConfig.class
+resources\RoomResource.class
+com\bookstore\smartcampusapi\JakartaRestConfiguration.class
+models\SensorReading.class
+models\Sensor.class
